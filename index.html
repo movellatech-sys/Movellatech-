@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movellatech (Private) Limited | Apps, IoT and cloud software from Harare</title>
+<meta name="description" content="Movellatech (Private) Limited designs and builds mobile apps, IoT services and cloud platforms from Harare, Zimbabwe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10283B;
+  --paper:#F5F8F7;
+  --line:#CFDAD8;
+  --teal:#0B7F83;
+  --amber:#E3A02F;
+  --muted:#4A6070;
+  --head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:1rem;flex-wrap:wrap}
+.brand{font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none}
+nav a{margin-left:1.25rem;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--teal)}
+.hero{background:var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding-top:4.5rem;padding-bottom:4.5rem}
+.hero h1{font-family:var(--head);font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 1.25rem;max-width:18ch}
+.hero p{font-size:1.15rem;max-width:46ch;margin:0 0 2rem;color:#D5E2E6}
+.btn{display:inline-block;background:var(--amber);color:var(--ink);font-weight:600;text-decoration:none;padding:.8rem 1.4rem;border-radius:.4rem}
+.btn:hover{background:#F0B445}
+.net{width:100%;height:auto}
+.net .link{stroke:#4FB6B9;stroke-width:1.5;stroke-dasharray:4 6;animation:flow 3s linear infinite}
+.net .node{fill:var(--ink);stroke:#4FB6B9;stroke-width:2}
+.net .core{fill:var(--amber)}
+@keyframes flow{to{stroke-dashoffset:-20}}
+@media (prefers-reduced-motion:reduce){.net .link{animation:none}html{scroll-behavior:auto}}
+section.block{padding:4rem 0;border-bottom:1px solid var(--line)}
+h2{font-family:var(--head);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;margin:0 0 1rem}
+.lead{max-width:60ch;color:var(--muted)}
+.offer{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:2rem;border-top:1px solid var(--line)}
+.offer div{padding:1.5rem 1.5rem 1.5rem 0;border-bottom:1px solid var(--line)}
+.offer div:nth-child(odd){border-right:1px solid var(--line)}
+.offer div:nth-child(even){padding-left:1.5rem}
+.offer h3{font-family:var(--head);font-size:1.2rem;margin:0 0 .4rem}
+.offer p{margin:0;color:var(--muted);max-width:44ch}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.5rem 1.5rem;margin:1.5rem 0 0}
+.facts dt{font-weight:600}
+.facts dd{margin:0;color:var(--muted)}
+footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:3rem;padding-bottom:3rem}
+  .offer{grid-template-columns:1fr}
+  .offer div,.offer div:nth-child(even){padding:1.25rem 0;border-right:none}
+  nav a{margin:0 1rem 0 0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Movellatech</a>
+    <nav aria-label="Main">
+      <a href="#what-we-build">What we build</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Software and connected devices, built in Harare.</h1>
+        <p>Movellatech designs, builds and maintains mobile apps, IoT services and cloud platforms for businesses, schools and organisations.</p>
+        <a class="btn" href="#contact">Talk to us</a>
+      </div>
+      <svg class="net" viewBox="0 0 320 260" role="img" aria-label="Diagram of connected devices linked to a central cloud platform">
+        <line class="link" x1="160" y1="130" x2="50" y2="50"/>
+        <line class="link" x1="160" y1="130" x2="270" y2="45"/>
+        <line class="link" x1="160" y1="130" x2="45" y2="205"/>
+        <line class="link" x1="160" y1="130" x2="275" y2="210"/>
+        <line class="link" x1="50" y1="50" x2="270" y2="45"/>
+        <circle class="node" cx="50" cy="50" r="16"/>
+        <circle class="node" cx="270" cy="45" r="16"/>
+        <circle class="node" cx="45" cy="205" r="16"/>
+        <circle class="node" cx="275" cy="210" r="16"/>
+        <circle class="core" cx="160" cy="130" r="26"/>
+      </svg>
+    </div>
+  </div>
+
+  <section class="block" id="what-we-build">
+    <div class="wrap">
+      <h2>What we build</h2>
+      <p class="lead">We take a project from idea to a working product, then keep it running.</p>
+      <div class="offer">
+        <div>
+          <h3>Mobile and web apps</h3>
+          <p>Apps for phones and browsers, designed, tested and maintained for commercial, industrial, educational and government use.</p>
+        </div>
+        <div>
+          <h3>IoT services</h3>
+          <p>Connected sensors and devices, with the software that collects their data and puts it to use.</p>
+        </div>
+        <div>
+          <h3>Cloud platforms</h3>
+          <p>Hosted systems and internet services that stay available as the number of users grows.</p>
+        </div>
+        <div>
+          <h3>E-learning</h3>
+          <p>Learning platforms and curriculum tools, developed together with educational institutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <h2>About Movellatech</h2>
+      <p class="lead">Movellatech is a technology company based in Harare, Zimbabwe. We also research emerging technologies such as artificial intelligence, blockchain and big data, and work with partners on innovation and technology transfer.</p>
+      <dl class="facts">
+        <dt>Company</dt><dd>Movellatech (Private) Limited</dd>
+        <dt>Registered in</dt><dd>Zimbabwe, April 2026</dd>
+        <dt>Office</dt><dd>630 Churchill Avenue, Mount Pleasant, Harare</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <p class="lead">Tell us what you want to build. We reply to every message.</p>
+      <dl class="facts">
+        <dt>Email</dt><dd><a href="mailto:movellatech@gmail.com">movellatech@gmail.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+263790766896">+263 79 076 6896</a></dd>
+        <dt>Address</dt><dd>630 Churchill Avenue, Mount Pleasant, Harare, Zimbabwe</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Movellatech (Private) Limited. All rights reserved.</span>
+    <a href="privacy.html">Privacy policy</a>
+  </div>
+</footer>
+
+</body>
+</html>
